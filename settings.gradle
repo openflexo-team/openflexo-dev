@@ -41,7 +41,7 @@ includeBuild '../openflexo-xlsx'
 includeBuild '../openflexo-xml'
 includeBuild '../openflexo-json'
 includeBuild '../openflexo-markdown'
-//includeBuild '../openflexo-mcp'
+includeBuild '../openflexo-mcp'
 includeBuild '../openflexo-csv'
 
 // Server
